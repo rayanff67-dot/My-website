@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ريان احمد | أخصائية إدارة حسابات تواصل اجتماعي وصانعة محتوى</title>
+  <meta name="description" content="بورتفوليو احترافي لريان احمد — أخصائية إدارة حسابات التواصل الاجتماعي وصانعة محتوى." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sand: {
+              50: '#FBF8F3',
+              100: '#F5EFE6',
+              200: '#E8DFD2',
+              300: '#D4C7B4',
+            },
+            ink: {
+              DEFAULT: '#1A1814',
+              soft: '#3D3830',
+              muted: '#6B645A',
+            },
+            accent: {
+              DEFAULT: '#8B5E4B',
+              light: '#A67B68',
+              soft: '#E8D5CB',
+            },
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'serif'],
+            arabic: ['"Cairo"', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(26, 24, 20, 0.06)',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-arabic bg-sand-50 text-ink antialiased">
+
+  <!-- Navigation -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 md:px-8">
+      <a href="#home" class="group flex items-baseline gap-1">
+        <span class="font-display text-xl font-semibold italic tracking-tight text-ink md:text-2xl">Rayan</span>
+        <span class="text-sm text-accent">.</span>
+      </a>
+      <ul class="hidden items-center gap-8 text-sm font-medium text-ink-soft md:flex">
+        <li><a href="#skills" class="nav-link">المهارات</a></li>
+        <li><a href="#work" class="nav-link">الأعمال</a></li>
+        <li><a href="#copy" class="nav-link">عينات الكتابة</a></li>
+        <li><a href="#contact" class="nav-link">تواصل</a></li>
+      </ul>
+      <a href="#contact" class="hidden rounded-sm bg-ink px-4 py-2 text-sm text-sand-50 transition hover:bg-accent md:inline-block">تواصلي معي</a>
+      <button id="menu-btn" type="button" class="flex h-10 w-10 items-center justify-center text-ink md:hidden" aria-label="القائمة">
+        <svg id="menu-icon" class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="1.5" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="close-icon" class="hidden h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="1.5" d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </nav>
+    <div id="mobile-menu" class="hidden border-t border-sand-200 bg-sand-50/95 backdrop-blur-md md:hidden">
+      <ul class="flex flex-col gap-1 px-5 py-4 text-base font-medium text-ink-soft">
+        <li><a href="#skills" class="mobile-link block py-2">المهارات</a></li>
+        <li><a href="#work" class="mobile-link block py-2">الأعمال</a></li>
+        <li><a href="#copy" class="mobile-link block py-2">عينات الكتابة</a></li>
+        <li><a href="#contact" class="mobile-link block py-2">تواصل</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section id="home" class="hero-section relative min-h-screen overflow-hidden">
+      <div class="hero-bg absolute inset-0"></div>
+      <div class="relative mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-5 pb-20 pt-28 md:px-8 md:pb-24 md:pt-32">
+        <p class="reveal text-sm font-medium tracking-widest text-accent md:text-base">أخصائية إدارة حسابات تواصل اجتماعي</p>
+        <h1 class="reveal reveal-delay-1 mt-3 font-display text-5xl font-semibold italic leading-[1.1] tracking-tight text-ink md:text-7xl lg:text-8xl">
+          Rayan Ahmed
+        </h1>
+        <p class="reveal reveal-delay-2 mt-6 max-w-xl text-lg leading-relaxed text-ink-soft md:text-xl">
+          أصنع محتوى يُقرأ ويُحَب ويُحوَّل — أبني حضور العلامات التجارية على المنصات،
+          وأحوّل الأفكار إلى قصص رقمية تجذب الجمهور وتبني الثقة.
+        </p>
+        <div class="reveal reveal-delay-3 mt-10 flex flex-wrap items-center gap-4">
+          <a href="#contact" class="inline-flex items-center gap-2 bg-ink px-7 py-3.5 text-sand-50 transition hover:bg-accent">
+            تواصلي معي
+            <svg class="h-4 w-4 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#work" class="inline-flex items-center gap-2 border border-ink/20 px-7 py-3.5 text-ink transition hover:border-accent hover:text-accent">
+            استكشفي أعمالي
+          </a>
+        </div>
+      </div>
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-ink-muted">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="1.5" d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- 2. Skills -->
+    <section id="skills" class="border-t border-sand-200 bg-white py-20 md:py-28">
+      <div class="mx-auto max-w-6xl px-5 md:px-8">
+        <div class="max-w-2xl">
+          <p class="text-sm font-medium tracking-widest text-accent">ما أتقنه</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold text-ink md:text-5xl">المهارات والأدوات</h2>
+          <p class="mt-4 text-ink-soft">من الاستراتيجية إلى التنفيذ — أدوات ومنهجيات تُحوّل الحسابات إلى قنوات نمو حقيقية.</p>
+        </div>
+
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <!-- Skill cards -->
+          <article class="skill-card group border border-sand-200 bg-sand-50 p-6 transition hover:border-accent/40 hover:bg-white">
+            <div class="flex h-12 w-12 items-center justify-center bg-accent-soft text-accent">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+            </div>
+            <h3 class="mt-5 text-lg font-semibold text-ink">كتابة المحتوى</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-muted">كابشنز، سكربتات قصيرة، ثريدز، ونسخ إعلانية بأسلوب العلامة التجارية.</p>
+          </article>
+
+          <article class="skill-card group border border-sand-200 bg-sand-50 p-6 transition hover:border-accent/40 hover:bg-white">
+            <div class="flex h-12 w-12 items-center justify-center bg-accent-soft text-accent">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            </div>
+            <h3 class="mt-5 text-lg font-semibold text-ink">استراتيجية المحتوى</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-muted">تقويمات نشر، ركائز محتوى، وتحليل المنافسين لبناء خطة نمو واضحة.</p>
+          </article>
+
+          <article class="skill-card group border border-sand-200 bg-sand-50 p-6 transition hover:border-accent/40 hover:bg-white">
+            <div class="flex h-12 w-12 items-center justify-center bg-accent-soft text-accent">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <h3 class="mt-5 text-lg font-semibold text-ink">إدارة المجتمع</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-muted">ردود احترافية، بناء علاقات، وتحويل التفاعل إلى ولاء وفرص بيع.</p>
+          </article>
+
+          <article class="skill-card group border border-sand-200 bg-sand-50 p-6 transition hover:border-accent/40 hover:bg-white">
+            <div class="flex h-12 w-12 items-center justify-center bg-accent-soft text-accent">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            </div>
+            <h3 class="mt-5 text-lg font-semibold text-ink">إنتاج الريلز والقصص</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-muted">أفكار hook، تصوير، مونتاج خفيف، وتصميم بصري يجذب الانتباه خلال الثواني الأولى.</p>
+          </article>
+
+          <article class="skill-card group border border-sand-200 bg-sand-50 p-6 transition hover:border-accent/40 hover:bg-white">
+            <div class="flex h-12 w-12 items-center justify-center bg-accent-soft text-accent">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+            </div>
+            <h3 class="mt-5 text-lg font-semibold text-ink">التصميم البصري</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-muted">Canva Pro، قوالب هوية بصرية، وتصميم منشورات متسقة مع براند العملاء.</p>
+          </article>
+
+          <article class="skill-card group border border-sand-200 bg-sand-50 p-6 transition hover:border-accent/40 hover:bg-white">
+            <div class="flex h-12 w-12 items-center justify-center bg-accent-soft text-accent">
+              <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            </div>
+            <h3 class="mt-5 text-lg font-semibold text-ink">التحليل والتقارير</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-muted">Meta Business Suite، Insights، وقياس ROI مع تقارير شهرية واضحة.</p>
+          </article>
+        </div>
+
+        <!-- Tools strip -->
+        <div class="mt-12 flex flex-wrap items-center gap-3 border-t border-sand-200 pt-10">
+          <span class="ml-2 text-sm text-ink-muted">الأدوات:</span>
+          <span class="tool-chip">Instagram</span>
+          <span class="tool-chip">TikTok</span>
+          <span class="tool-chip">X (Twitter)</span>
+          <span class="tool-chip">Canva Pro</span>
+          <span class="tool-chip">CapCut</span>
+          <span class="tool-chip">Later / Meta</span>
+          <span class="tool-chip">Notion</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Case Studies -->
+    <section id="work" class="border-t border-sand-200 bg-sand-100/60 py-20 md:py-28">
+      <div class="mx-auto max-w-6xl px-5 md:px-8">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div class="max-w-3xl">
+            <p class="text-sm font-medium tracking-widest text-accent">معرض الأعمال</p>
+            <h2 class="mt-3 font-display text-3xl font-semibold text-ink md:text-5xl">نماذج المشاريع</h2>
+            <p class="mt-4 text-ink-soft leading-relaxed">هذه النماذج تم إعدادها كنماذج عمل توضيحية تعكس أسلوبي في التخطيط، كتابة المحتوى، وبناء الأفكار الإبداعية لحسابات التواصل الاجتماعي.</p>
+          </div>
+        </div>
+
+        <div class="mt-14 grid gap-6 md:grid-cols-3">
+          <button type="button" class="case-card group text-right" data-case="1" aria-label="فتح نموذج كافيه دارة">
+            <div class="overflow-hidden">
+              <div class="case-thumb case-thumb-1 relative aspect-[4/5] w-full">
+                <div class="absolute inset-0 flex items-end p-5">
+                  <span class="bg-white/90 px-3 py-1 text-xs font-medium text-ink">قهوة ومقاهي</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5">
+              <h3 class="text-xl font-semibold text-ink transition group-hover:text-accent">كافيه دارة — إعادة بناء الحضور</h3>
+              <p class="mt-2 text-sm text-ink-muted">نموذج تخطيطي لهوية محتوى دافئة وجذابة</p>
+              <span class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-accent">
+                عرض التفاصيل
+                <svg class="h-4 w-4 rotate-180 transition group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="case-card group text-right" data-case="2" aria-label="فتح نموذج متجر لينا">
+            <div class="overflow-hidden">
+              <div class="case-thumb case-thumb-2 relative aspect-[4/5] w-full">
+                <div class="absolute inset-0 flex items-end p-5">
+                  <span class="bg-white/90 px-3 py-1 text-xs font-medium text-ink">تجارة إلكترونية</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5">
+              <h3 class="text-xl font-semibold text-ink transition group-hover:text-accent">متجر لينا — إطلاق مجموعة صيفية</h3>
+              <p class="mt-2 text-sm text-ink-muted">أفكار حملات وسكربتات لإطلاق منتج</p>
+              <span class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-accent">
+                عرض التفاصيل
+                <svg class="h-4 w-4 rotate-180 transition group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </button>
+
+          <button type="button" class="case-card group text-right" data-case="3" aria-label="فتح نموذج عيادات ألق">
+            <div class="overflow-hidden">
+              <div class="case-thumb case-thumb-3 relative aspect-[4/5] w-full">
+                <div class="absolute inset-0 flex items-end p-5">
+                  <span class="bg-white/90 px-3 py-1 text-xs font-medium text-ink">رعاية صحية</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-5">
+              <h3 class="text-xl font-semibold text-ink transition group-hover:text-accent">عيادات ألق — محتوى تثقيفي موثوق</h3>
+              <p class="mt-2 text-sm text-ink-muted">محتوى تثقيفي يبني الثقة والوضوح</p>
+              <span class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-accent">
+                عرض التفاصيل
+                <svg class="h-4 w-4 rotate-180 transition group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Copywriting Tabs -->
+    <section id="copy" class="border-t border-sand-200 bg-white py-20 md:py-28">
+      <div class="mx-auto max-w-6xl px-5 md:px-8">
+        <div class="max-w-2xl">
+          <p class="text-sm font-medium tracking-widest text-accent">صوت العلامة</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold text-ink md:text-5xl">عينات كتابة المحتوى</h2>
+          <p class="mt-4 text-ink-soft">نماذج جاهزة توضّح أسلوب الكتابة عبر المنصات المختلفة.</p>
+        </div>
+
+        <div class="mt-10" role="tablist" aria-label="عينات الكتابة">
+          <div class="flex flex-wrap gap-2 border-b border-sand-200 pb-1">
+            <button type="button" role="tab" class="tab-btn active" data-tab="instagram" aria-selected="true">كابشن إنستغرام</button>
+            <button type="button" role="tab" class="tab-btn" data-tab="tiktok" aria-selected="false">سكربت تيك توك</button>
+            <button type="button" role="tab" class="tab-btn" data-tab="x" aria-selected="false">ثريد منصة X</button>
+          </div>
+
+          <div class="mt-8">
+            <!-- Instagram -->
+            <div id="tab-instagram" role="tabpanel" class="tab-panel">
+              <div class="grid gap-8 lg:grid-cols-5">
+                <div class="lg:col-span-2">
+                  <p class="text-xs font-medium uppercase tracking-wider text-accent">إنستغرام · منشور كاروسيل</p>
+                  <h3 class="mt-2 text-xl font-semibold text-ink">براند عناية بالبشرة</h3>
+                  <p class="mt-2 text-sm text-ink-muted">نبرة دافئة، تعليمية، تحث على التجربة دون ضغط بيعي مباشر.</p>
+                </div>
+                <div class="copy-sample lg:col-span-3">
+                  <p class="leading-relaxed text-ink-soft">
+                    بشرتكِ ما تحتاج «معجزة»… تحتاج روتين يفهمها.<br/><br/>
+                    كثير منّا نبدّل المنتجات كل أسبوع لأن النتيجة ما ظهرت بسرعة — والمشكلة مو في المنتج، المشكلة في الاستمرارية.<br/><br/>
+                    في مجموعة «صفاء» صمّمنا 3 خطوات فقط:<br/>
+                    ١) تنظيف لطيف<br/>
+                    ٢) ترطيب عميق<br/>
+                    ٣) حماية نهارية<br/><br/>
+                    جربيها ١٤ يوم، ولاحظي الفرق بنفسكِ.<br/><br/>
+                    أي خطوة من الروتين تحبين نفصّلها لكِ؟ اكتبي في التعليقات<br/><br/>
+                    <span class="text-accent">#عناية_بالبشرة #روتين_يومي #جمال_طبيعي</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- TikTok -->
+            <div id="tab-tiktok" role="tabpanel" class="tab-panel hidden">
+              <div class="grid gap-8 lg:grid-cols-5">
+                <div class="lg:col-span-2">
+                  <p class="text-xs font-medium uppercase tracking-wider text-accent">تيك توك · فيديو ٣٠ ثانية</p>
+                  <h3 class="mt-2 text-xl font-semibold text-ink">براند مقاهي</h3>
+                  <p class="mt-2 text-sm text-ink-muted">Hook قوي في أول ثانيتين، ثم قصة سريعة تنتهي بدعوة واضحة.</p>
+                </div>
+                <div class="copy-sample lg:col-span-3">
+                  <div class="space-y-4 text-ink-soft">
+                    <div>
+                      <span class="text-xs font-semibold text-accent">[٠–٢ ثانية] Hook مرئي + صوتي:</span>
+                      <p class="mt-1">«توقفي عن طلب نفس القهوة كل مرة…»</p>
+                    </div>
+                    <div>
+                      <span class="text-xs font-semibold text-accent">[٢–١٢ ثانية] المشكلة:</span>
+                      <p class="mt-1">لقطة سريعة لطلبات متكررة، ثم انتقال لـ «المشكلة؟ تفوّتين نكهات مصممة خصيصاً لمزاجكِ.»</p>
+                    </div>
+                    <div>
+                      <span class="text-xs font-semibold text-accent">[١٢–٢٥ ثانية] الحل:</span>
+                      <p class="mt-1">عرض ٣ مشروبات موسمية مع نص على الشاشة: «دافئ · منعش · جريء» — صوت خفيف للتحضير.</p>
+                    </div>
+                    <div>
+                      <span class="text-xs font-semibold text-accent">[٢٥–٣٠ ثانية] CTA:</span>
+                      <p class="mt-1">«اكتبي مزاجكِ اليوم… ونرشّح لكِ مشروبك.» مع ظهور موقع الفرع / كود الخصم.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- X Thread -->
+            <div id="tab-x" role="tabpanel" class="tab-panel hidden">
+              <div class="grid gap-8 lg:grid-cols-5">
+                <div class="lg:col-span-2">
+                  <p class="text-xs font-medium uppercase tracking-wider text-accent">منصة X · ثريد</p>
+                  <h3 class="mt-2 text-xl font-semibold text-ink">نصيحة لصانعات المحتوى</h3>
+                  <p class="mt-2 text-sm text-ink-muted">أسلوب مباشر، قوائم قصيرة، وخاتمة عملية قابلة للتطبيق فوراً.</p>
+                </div>
+                <div class="copy-sample lg:col-span-3">
+                  <div class="space-y-4 text-ink-soft">
+                    <p><span class="font-semibold text-ink">١/</span> أغلب الحسابات ما تفشل بسبب «قلة الإبداع» — تفشل لأنها تنشر بدون نظام.</p>
+                    <p><span class="font-semibold text-ink">٢/</span> قبل ما تفتحي Canva، اسألي ٣ أسئلة: لمن أكتب؟ ماذا يريدون الآن؟ وما الذي أريدهم أن يفعلوه بعد المنشور؟</p>
+                    <p><span class="font-semibold text-ink">٣/</span> ركّزي على ٣ ركائز محتوى فقط (تعليم · إلهام · بيع ناعم). كل منشور ينتمي لواحدة منها.</p>
+                    <p><span class="font-semibold text-ink">٤/</span> قيسي أسبوعياً: الحفظ، المشاركة، والرسائل الواردة — مو الإعجابات وحدها.</p>
+                    <p><span class="font-semibold text-ink">٥/</span> الخلاصة: الثبات + وضوح الهدف يتغلّبان على «منشور أسطوري» مرّة واحدة في الشهر.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact -->
+    <section id="contact" class="relative overflow-hidden border-t border-sand-200 bg-ink py-20 text-sand-50 md:py-28">
+      <div class="contact-pattern absolute inset-0 opacity-30"></div>
+      <div class="relative mx-auto max-w-6xl px-5 md:px-8">
+        <div class="max-w-2xl">
+          <p class="text-sm font-medium tracking-widest text-accent-light">لنبدأ معاً</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold md:text-5xl">تواصلي معي</h2>
+          <p class="mt-4 text-sand-200">جاهزة لمناقشة مشروعكِ القادم — رد سريع عبر واتساب أو البريد.</p>
+        </div>
+
+        <div class="mt-12 grid gap-4 sm:grid-cols-2">
+          <a href="https://wa.me/966500000000" target="_blank" rel="noopener noreferrer"
+             class="contact-link group flex items-center gap-5 border border-white/10 bg-white/5 p-6 transition hover:border-accent-light/50 hover:bg-white/10">
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center bg-accent text-sand-50">
+              <svg class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 6.185L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </div>
+            <div>
+              <p class="text-sm text-sand-300">واتساب</p>
+              <p class="mt-1 text-lg font-semibold transition group-hover:text-accent-light">+966 50 000 0000</p>
+              <p class="mt-1 text-sm text-sand-300">اضغطي للمراسلة مباشرة</p>
+            </div>
+          </a>
+
+          <a href="mailto:rayanff67@gmail.com"
+             class="contact-link group flex items-center gap-5 border border-white/10 bg-white/5 p-6 transition hover:border-accent-light/50 hover:bg-white/10">
+            <div class="flex h-14 w-14 shrink-0 items-center justify-center bg-accent text-sand-50">
+              <svg class="h-7 w-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <p class="text-sm text-sand-300">البريد الإلكتروني</p>
+              <p class="mt-1 text-lg font-semibold transition group-hover:text-accent-light">rayanff67@gmail.com</p>
+              <p class="mt-1 text-sm text-sand-300">للاستفسارات والعروض</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 bg-ink px-5 py-8 text-center text-sm text-sand-300 md:px-8">
+    <p>© <span id="year"></span> ريان احمد — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div id="case-modal" class="fixed inset-0 z-[60] hidden" aria-hidden="true">
+    <div class="modal-backdrop absolute inset-0 bg-ink/70 backdrop-blur-sm"></div>
+    <div class="absolute inset-0 overflow-y-auto p-4 md:p-8">
+      <div class="mx-auto my-8 max-w-3xl bg-sand-50 shadow-soft" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="flex items-start justify-between border-b border-sand-200 px-6 py-5 md:px-8">
+          <div>
+            <p id="modal-category" class="text-xs font-medium tracking-wider text-accent"></p>
+            <h3 id="modal-title" class="mt-1 font-display text-2xl font-semibold text-ink md:text-3xl"></h3>
+          </div>
+          <button type="button" id="modal-close" class="flex h-10 w-10 items-center justify-center text-ink-muted transition hover:text-ink" aria-label="إغلاق">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-width="1.5" d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <div class="px-6 py-6 md:px-8 md:py-8">
+          <div id="modal-media" class="aspect-video w-full overflow-hidden"></div>
+          <div class="mt-8 grid gap-8 md:grid-cols-3">
+            <div>
+              <h4 class="text-sm font-semibold text-accent">الهدف</h4>
+              <p id="modal-goal" class="mt-2 text-sm leading-relaxed text-ink-soft"></p>
+            </div>
+            <div>
+              <h4 class="text-sm font-semibold text-accent">دوري</h4>
+              <p id="modal-role" class="mt-2 text-sm leading-relaxed text-ink-soft"></p>
+            </div>
+            <div>
+              <h4 class="text-sm font-semibold text-accent">محاور النموذج</h4>
+              <ul id="modal-results" class="mt-2 space-y-2 text-sm text-ink-soft"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
